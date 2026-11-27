@@ -18,7 +18,7 @@ alt="visitors">
 </p>
 <p align="center">
   <sub>⠀⠀</sub><br>
-<a href="https://rentry.co/marc-marquez">dashboard</a>　　ᅠᅠ<a href="https://guns.lol/motogp">guns.lol</a>ᅠᅠ　　<a href="https://weare93.straw.page/">strawpage</a>　　ᅠᅠ<a href="https://symbrock.atabook.org/">ata</a>
+<a href="https://rentry.co/marc-marquez">dashboard</a>　　ᅠᅠ<a href="https://guns.lol/motogp">guns.lol</a>ᅠᅠ　　<a href="https://93grandstand.straw.page/">strawpage</a>　　ᅠᅠ<a href="https://symbrock.atabook.org/">ata</a>
 <br><br><br>
 
 ⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀
