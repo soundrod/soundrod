@@ -5,8 +5,8 @@ alt="visitors">
 <sub>ᅠᅠ</sub>
 <img align="left" width="35%" src="https://github.com/user-attachments/assets/e903696c-8df2-46dd-9122-f4461b0f97b7" />
 <p align="center">
-<sub>AᅠᅠSICKNESSᅠᅠONLYᅠᅠOFᅠᅠAᅠᅠPOACHERSᅠᅠPRIDE.</sub></sub><br>
-<sub>ROTTINGᅠᅠDEEPᅠᅠINᅠᅠYOU'REᅠᅠFLESH.</sub></sub><br>ᅠᅠ
+<sub>A SICKNESS ONLY OF A POACHERS PRIDE.</sub></sub><br>
+<sub>ROTTING DEEP IN YOU'RE FLESH.</sub></sub><br>ᅠᅠ
 
 <sub></sub>
 <br>
@@ -18,7 +18,7 @@ alt="visitors">
 </p>
 <p align="center">
   <sub>⠀⠀</sub><br>
-<a href="https://rentry.co/marc-marquez">dashboard</a>　　ᅠᅠ<a href="https://guns.lol/motogp">guns.lol</a>ᅠᅠ　　<a href="https://93grandstand.straw.page/">strawpage</a>　　ᅠᅠ<a href="https://symbrock.atabook.org/">ata</a>
+<a href="https://rentry.co/marc-marquez">dashboard</a>　　<a href="https://guns.lol/motogp">guns.lol</a>　　<a href="https://93grandstand.straw.page/">strawpage</a>　　<a href="https://symbrock.atabook.org/">ata</a>
 <br><br><br>
 
 ⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀
